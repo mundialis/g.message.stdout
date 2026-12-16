@@ -16,6 +16,7 @@ jobs:
       black-version: ''
       pylint-version: ''
       ruff-version: ''
+      BASH_SEVERITY: 'warning'
       SUPER_LINTER_FILTER_REGEX_EXCLUDE: '.*'
     # the workflow requires permissions that need to be granted by the parent job:
     permissions:
